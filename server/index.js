@@ -83,15 +83,7 @@ app.delete("/delete/:id", async (req, res) => {
   res.send({ success: true, message: "data deleted successfully", data: data });
 });
 
-// mongoose
-//   .connect
-//     "mongodb+srv://root:1234@cluster0.hp2dlnp.mongodb.net/?retryWrites=true&w=majority"
-  
-//   .then(() => {
-//     console.log("Connected to DB");
-//     app.listen(PORT, () => console.log("Server is running on port " + PORT));
-//   })
-//   .catch((err) => console.log(err));
+
  mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
